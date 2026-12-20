@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Studies — Shrimanta Satpati</title>
+  <meta name="description" content="Extended 3-beat technical case studies, measured metrics, limitations, and reproducible repositories by Shrimanta Satpati.">
+  <meta property="og:title" content="Case Studies — Shrimanta Satpati">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <style>
+    :root { --bg:#F7F7F4; --surface:#FFFFFF; --ink:#16202A; --muted:#4A5568; --accent:#0F766E; --border:#E2E5E1; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-family:"Inter",system-ui,sans-serif; line-height:1.65; }
+    .container { max-width:860px; margin:0 auto; padding:32px 20px 64px; }
+    a { color:var(--accent); font-weight:600; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    h1 { font-size:2rem; letter-spacing:-0.025em; margin:16px 0 8px; }
+    article { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:24px; margin-top:20px; }
+    h2 { margin:0 0 10px; font-size:1.3rem; }
+    table { width:100%; border-collapse:collapse; margin:14px 0; font-size:14px; }
+    th, td { border-bottom:1px solid var(--border); padding:8px 6px; text-align:left; }
+    th { font-family:"JetBrains Mono",monospace; font-size:12px; color:var(--muted); }
+    code { font-family:"JetBrains Mono",monospace; font-size:0.9em; }
+    .note { font-size:13.5px; color:var(--muted); border-left:3px solid var(--accent); padding-left:12px; margin-top:12px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <p><a href="index.html">← Back to Portfolio</a></p>
+    <h1>Extended Case Study Notes</h1>
+    <p style="color:var(--muted);">Full problem framing, engineering decisions, verified metrics, and honest limitations.</p>
+
+    <article id="ml-capstone">
+      <h2>1. Search Ranking &amp; Content Refresh Scoring (FlyRank ML Capstone)</h2>
+      <p><strong>Cohort setup:</strong> Non-overlapping monthly cohorts from <code>FlyRank/internship-warehouse</code> (<code>v20260703</code>, <code>78.8M</code> daily rows). Target: <code>y_decline_20pct = (imp_target &lt; 0.80 * imp_prev)</code> for visible pages (<code>imp_prev ≥ 100</code>).</p>
+      <table>
+        <thead><tr><th>Model (Sealed June 2026, n=102,917)</th><th>Base Rate</th><th>P@50</th><th>P@100</th><th>P@500</th><th>ROC AUC</th><th>AP</th></tr></thead>
+        <tbody>
+          <tr><td>Dummy prior</td><td>0.685</td><td>0.700</td><td>0.700</td><td>0.678</td><td>0.5000</td><td>0.6850</td></tr>
+          <tr><td>Frozen Baseline Rule (ML-07)</td><td>0.685</td><td>0.860</td><td>0.880</td><td>0.962</td><td>0.6144</td><td>0.7742</td></tr>
+          <tr><td>LogisticRegression (16 portable)</td><td>0.685</td><td>0.760</td><td>0.830</td><td>0.860</td><td>0.5591</td><td>0.7246</td></tr>
+          <tr><td>RandomForest (16 portable)</td><td>0.685</td><td>0.880</td><td>0.900</td><td>0.916</td><td>0.6566</td><td>0.8028</td></tr>
+          <tr><td><strong>Blended 60/40 (RF + Rule)</strong></td><td>0.685</td><td><strong>0.900</strong></td><td><strong>0.930</strong></td><td><strong>0.982</strong></td><td><strong>0.6676</strong></td><td><strong>0.8093</strong></td></tr>
+        </tbody>
+      </table>
+      <p class="note"><strong>Limitation:</strong> Observational data only — scores rank decline risk for human review and never prove causal refresh impact. Observed base rate shifted +13.6pp Apr→Jun (0.549→0.685), exceeding our ±10pp recalibration trigger.</p>
+      <p><a href="https://shrimantasatpati.github.io/flyrank-ml-internship/" target="_blank" rel="noopener noreferrer">Live Paper →</a> · <a href="https://github.com/shrimantasatpati/flyrank-ml-internship" target="_blank" rel="noopener noreferrer">Repository →</a></p>
+    </article>
+
+    <article id="mcp-suite">
+      <h2>2. Unified 3-Agent Personal Assistant Suite (stdio MCP Server)</h2>
+      <p><strong>Design:</strong> Single pure-Python 3.11 stdlib MCP server (<code>agents/mcp_server.py</code>) exposing 12 tools, 3 resources, and 3 prompts across three personal agents: Study &amp; Research Coach (SM-2 spaced repetition + grounded quiz), Workflow &amp; Task Triage (4-mode Effort×Impact classifier), and Job &amp; Internship Tracker (JD keyword-fit check + human-reviewed follow-up drafts).</p>
+      <p><strong>Verification:</strong> Automated 18-case evaluation harness (6 per agent) passes <code>18/18 (100%)</code>, including negative guardrails (out-of-range SM-2 score rejection, missing-topic refusal, locking irreversible actions to <code>Just Me</code>, honest gap flagging on JD audits, and disabling auto-send on email drafts).</p>
+      <p class="note"><strong>Limitation:</strong> Local JSON files are single-user and not encrypted at rest; keep personal data inside gitignored <code>agents/data/</code>.</p>
+      <p><a href="https://github.com/shrimantasatpati/flyrank-ai-fluency" target="_blank" rel="noopener noreferrer">Repository →</a></p>
+    </article>
+
+    <article id="other-work">
+      <h2>3. Additional Public Repositories</h2>
+      <ul>
+        <li><a href="https://github.com/shrimantasatpati/CRM-Data-Analysis-and-Automation-with-Agentic-AI" target="_blank" rel="noopener noreferrer">CRM Data Analysis &amp; Automation with Agentic AI</a> — FastAPI + Next.js, Gemini/Groq, NL→SQL querying, automated email intelligence.</li>
+        <li><a href="https://github.com/shrimantasatpati/DocuGuard-AI-Agents-Intensive-Vibe-Coding-Capstone-Project" target="_blank" rel="noopener noreferrer">DocuGuard Enterprise</a> — Dual-MCP multi-agent pipeline using Gemini 2.5 Flash to route and redact PII and corporate secrets.</li>
+        <li><a href="https://github.com/shrimantasatpati/Microsoft-Phi-2-Streamlit" target="_blank" rel="noopener noreferrer">Microsoft Phi-2 Streamlit App</a> — Lightweight SLM text generation demo hosted on Hugging Face Spaces (15★).</li>
+      </ul>
+    </article>
+  </div>
+</body>
+</html>

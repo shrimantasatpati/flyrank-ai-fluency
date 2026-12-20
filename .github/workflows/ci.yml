@@ -1,0 +1,37 @@
+name: ai-fluency-ci
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run unit test suite
+        run: python -m unittest discover -s tests -v
+
+      - name: Run 3-agent evaluation harness
+        run: python -m agents.eval_harness
+
+      - name: Run portfolio QA and secret audit
+        run: python scripts/qa_audit.py
+
+      - name: Verify live site URL file
+        run: |
+          URL=$(tr -d '[:space:]' < submission/site_url.txt)
+          echo "Configured site URL: $URL"
+          case "$URL" in
+            https://*) echo "OK" ;;
+            *) echo "Invalid URL in submission/site_url.txt" && exit 1 ;;
+          esac

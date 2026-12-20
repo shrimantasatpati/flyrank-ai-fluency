@@ -1,0 +1,24 @@
+{
+  "applications": [
+    {
+      "id": "J001",
+      "company": "Example AI Labs (DEMO)",
+      "role": "Applied AI Engineer",
+      "status": "applied",
+      "updated_on": "2026-12-10",
+      "follow_up_on": "2026-12-17",
+      "notes": "Synthetic demo entry — replace with real applications locally (agents/data/ is gitignored).",
+      "auto_submit_allowed": false
+    },
+    {
+      "id": "J002",
+      "company": "Search Analytics Studio (DEMO)",
+      "role": "ML Engineer — Ranking & Evals",
+      "status": "saved",
+      "updated_on": "2026-12-19",
+      "follow_up_on": "2026-12-26",
+      "notes": "Synthetic demo entry highlighting FlyRank ML Capstone fit.",
+      "auto_submit_allowed": false
+    }
+  ]
+}

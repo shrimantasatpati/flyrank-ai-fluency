@@ -1,0 +1,60 @@
+{
+  "tasks": [
+    {
+      "id": "T001",
+      "status": "open",
+      "created_on": "2026-12-21",
+      "title": "Record 2-minute live agent demo video for FL-07",
+      "minutes": 25,
+      "impact": 5,
+      "effort": 2,
+      "mode": "Just Me",
+      "human_approval_required": true,
+      "priority_score": 100,
+      "est_saved_minutes": 0.0,
+      "rationale": "High-stakes, irreversible, or personal-voice task — locked to human execution/approval."
+    },
+    {
+      "id": "T002",
+      "status": "open",
+      "created_on": "2026-12-21",
+      "title": "Audit portfolio HTML links and Open Graph meta tags",
+      "minutes": 15,
+      "impact": 4,
+      "effort": 1,
+      "mode": "Automate",
+      "human_approval_required": false,
+      "priority_score": 92,
+      "est_saved_minutes": 10.5,
+      "rationale": "Repeatable, rule-verifiable task suitable for scripts or scheduled workflows."
+    },
+    {
+      "id": "T003",
+      "status": "open",
+      "created_on": "2026-12-21",
+      "title": "Format Week 8 retrospective table in README",
+      "minutes": 20,
+      "impact": 3,
+      "effort": 1,
+      "mode": "Delegate",
+      "human_approval_required": false,
+      "priority_score": 74,
+      "est_saved_minutes": 9.0,
+      "rationale": "Bounded formatting or extraction task easy to check quickly via diff."
+    },
+    {
+      "id": "T004",
+      "status": "open",
+      "created_on": "2026-12-21",
+      "title": "Draft case study trade-offs section with AI review",
+      "minutes": 40,
+      "impact": 4,
+      "effort": 3,
+      "mode": "Collaborate",
+      "human_approval_required": false,
+      "priority_score": 84,
+      "est_saved_minutes": 10.0,
+      "rationale": "Needs iterative thinking; draft with AI and keep final judgment human."
+    }
+  ]
+}

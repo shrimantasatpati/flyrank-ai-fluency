@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shrimantasatpati.github.io/flyrank-ai-fluency/sitemap.xml

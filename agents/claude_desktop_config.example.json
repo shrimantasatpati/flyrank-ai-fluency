@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "flyrank-ai-fluency-agents": {
+      "command": "python",
+      "args": ["-m", "agents.mcp_server"],
+      "cwd": "d:\\Flyrank\\flyrank-ai-fluency"
+    }
+  }
+}

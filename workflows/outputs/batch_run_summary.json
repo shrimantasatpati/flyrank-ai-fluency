@@ -1,0 +1,112 @@
+[
+  {
+    "source": "week_01.md",
+    "title": "Week 01 \u2014 ML Pipeline & Onboarding (Synthetic Sample)",
+    "item_count": 6,
+    "total_minutes": 165,
+    "mode_counts": {
+      "Just Me": 1,
+      "Automate": 3,
+      "Collaborate": 2,
+      "Delegate": 0
+    },
+    "human_gates": 1,
+    "est_saved_minutes": 45.5,
+    "qa_passed": true,
+    "qa_checks": {
+      "zero_dropped_items": true,
+      "has_top_action": true,
+      "human_gates_flagged": true,
+      "non_empty_source": true
+    },
+    "elapsed_ms": 1.11
+  },
+  {
+    "source": "week_02.md",
+    "title": "Week 02 \u2014 Prompting & Evaluation (Synthetic Sample)",
+    "item_count": 6,
+    "total_minutes": 170,
+    "mode_counts": {
+      "Just Me": 1,
+      "Automate": 2,
+      "Collaborate": 2,
+      "Delegate": 1
+    },
+    "human_gates": 1,
+    "est_saved_minutes": 26.5,
+    "qa_passed": true,
+    "qa_checks": {
+      "zero_dropped_items": true,
+      "has_top_action": true,
+      "human_gates_flagged": true,
+      "non_empty_source": true
+    },
+    "elapsed_ms": 0.59
+  },
+  {
+    "source": "week_03.md",
+    "title": "Week 03 \u2014 Portfolio Identity & Content Map (Synthetic Sample)",
+    "item_count": 6,
+    "total_minutes": 150,
+    "mode_counts": {
+      "Just Me": 1,
+      "Automate": 2,
+      "Collaborate": 2,
+      "Delegate": 1
+    },
+    "human_gates": 1,
+    "est_saved_minutes": 32.2,
+    "qa_passed": true,
+    "qa_checks": {
+      "zero_dropped_items": true,
+      "has_top_action": true,
+      "human_gates_flagged": true,
+      "non_empty_source": true
+    },
+    "elapsed_ms": 0.63
+  },
+  {
+    "source": "week_04.md",
+    "title": "Week 04 \u2014 Automation & MCP Integration (Synthetic Sample)",
+    "item_count": 6,
+    "total_minutes": 175,
+    "mode_counts": {
+      "Just Me": 1,
+      "Automate": 3,
+      "Collaborate": 1,
+      "Delegate": 1
+    },
+    "human_gates": 1,
+    "est_saved_minutes": 67.2,
+    "qa_passed": true,
+    "qa_checks": {
+      "zero_dropped_items": true,
+      "has_top_action": true,
+      "human_gates_flagged": true,
+      "non_empty_source": true
+    },
+    "elapsed_ms": 0.56
+  },
+  {
+    "source": "week_05.md",
+    "title": "Week 05 \u2014 Launch, QA & Outreach (Synthetic Sample)",
+    "item_count": 6,
+    "total_minutes": 145,
+    "mode_counts": {
+      "Just Me": 4,
+      "Automate": 2,
+      "Collaborate": 0,
+      "Delegate": 0
+    },
+    "human_gates": 4,
+    "est_saved_minutes": 21.0,
+    "qa_passed": true,
+    "qa_checks": {
+      "zero_dropped_items": true,
+      "has_top_action": true,
+      "human_gates_flagged": true,
+      "non_empty_source": true
+    },
+    "elapsed_ms": 0.56
+  }
+]

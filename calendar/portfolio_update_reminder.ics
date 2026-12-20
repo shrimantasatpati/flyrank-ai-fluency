@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Shrimanta Satpati//FlyRank AI Fluency//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:flyrank-portfolio-update-2026@shrimantasatpati.github.io
+DTSTAMP:20261221T000000Z
+DTSTART:20270121T100000Z
+DTEND:20270121T103000Z
+RRULE:FREQ=MONTHLY;BYMONTHDAY=21
+SUMMARY:Update Portfolio — Add Next 3-Beat Case Study
+DESCRIPTION:Monthly 30-min check-in from FlyRank General AI Fluency (fl-cap / Keep Building): review latest shipped project, draft 3 beats (Problem, Decisions/Actions, Measured Outcome), update docs/index.html, run scripts/qa_audit.py, and push to main.
+LOCATION:https://github.com/shrimantasatpati/flyrank-ai-fluency
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

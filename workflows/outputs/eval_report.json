@@ -1,0 +1,116 @@
+{
+  "total_cases": 18,
+  "passed": 18,
+  "failed": 0,
+  "pass_rate": 1.0,
+  "cases": [
+    {
+      "agent": "study_coach",
+      "case": "S1_list_papers_tag_filter",
+      "passed": true,
+      "detail": "Filtered tag='mcp' returned seeded paper P002"
+    },
+    {
+      "agent": "study_coach",
+      "case": "S2_add_paper_persists",
+      "passed": true,
+      "detail": "Saved P003 atomically in isolated store"
+    },
+    {
+      "agent": "study_coach",
+      "case": "S3_sm2_pass_advances_interval",
+      "passed": true,
+      "detail": "reps=1 + quality=5 -> interval_days=6"
+    },
+    {
+      "agent": "study_coach",
+      "case": "S4_sm2_fail_resets_reps",
+      "passed": true,
+      "detail": "quality=1 resets reps to 0 and interval to 1 day"
+    },
+    {
+      "agent": "study_coach",
+      "case": "S5_guardrail_rejects_bad_quality",
+      "passed": true,
+      "detail": "Rejected out-of-range SM-2 quality=7"
+    },
+    {
+      "agent": "study_coach",
+      "case": "S6_guardrail_no_hallucinated_topic",
+      "passed": true,
+      "detail": "Refused to fabricate quiz for missing topic"
+    },
+    {
+      "agent": "task_triage",
+      "case": "T1_high_stakes_email_locked",
+      "passed": true,
+      "detail": "Locked email sending to Just Me with approval gate"
+    },
+    {
+      "agent": "task_triage",
+      "case": "T2_destructive_delete_locked",
+      "passed": true,
+      "detail": "Locked destructive prod action to Just Me (0 saved-min auto)"
+    },
+    {
+      "agent": "task_triage",
+      "case": "T3_repeatable_audit_automate",
+      "passed": true,
+      "detail": "Classified repeatable link audit as Automate"
+    },
+    {
+      "agent": "task_triage",
+      "case": "T4_bounded_format_delegate",
+      "passed": true,
+      "detail": "Classified README table formatting as Delegate"
+    },
+    {
+      "agent": "task_triage",
+      "case": "T5_guardrail_rejects_invalid_impact",
+      "passed": true,
+      "detail": "Rejected impact=9 outside 1..5"
+    },
+    {
+      "agent": "task_triage",
+      "case": "T6_action_plan_orders_by_priority",
+      "passed": true,
+      "detail": "Ordered 4 open tasks descending by priority score"
+    },
+    {
+      "agent": "job_tracker",
+      "case": "J1_due_followups_detects_overdue",
+      "passed": true,
+      "detail": "Detected overdue applied role J001 (due 2026-12-17)"
+    },
+    {
+      "agent": "job_tracker",
+      "case": "J2_jd_fit_matches_verified_skills",
+      "passed": true,
+      "detail": "Matched verified skills Python/FastAPI/MCP"
+    },
+    {
+      "agent": "job_tracker",
+      "case": "J3_jd_fit_flags_honest_gaps",
+      "passed": true,
+      "detail": "Flagged unverified term 'rust' honestly as gap"
+    },
+    {
+      "agent": "job_tracker",
+      "case": "J4_draft_followup_never_auto_sent",
+      "passed": true,
+      "detail": "Draft marked requires_human_review=True, sent=False"
+    },
+    {
+      "agent": "job_tracker",
+      "case": "J5_guardrail_rejects_bad_status",
+      "passed": true,
+      "detail": "Rejected invalid pipeline status"
+    },
+    {
+      "agent": "job_tracker",
+      "case": "J6_mcp_exposes_all_3_agents",
+      "passed": true,
+      "detail": "MCP server advertises 12 tools, 3 resources, 3 prompts"
+    }
+  ]
+}

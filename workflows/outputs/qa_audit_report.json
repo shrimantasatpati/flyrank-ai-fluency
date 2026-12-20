@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "issue_count": 0,
+  "issues": [],
+  "checks": [
+    {
+      "check": "required_files",
+      "passed": true,
+      "detail": "all 5 present"
+    },
+    {
+      "check": "index.html:internal_links",
+      "passed": true,
+      "detail": "0 broken links"
+    },
+    {
+      "check": "index.html:seo_meta",
+      "passed": true,
+      "detail": "title=True, desc=True, vp=True, og=True, fav=True"
+    },
+    {
+      "check": "index.html:a11y_basics",
+      "passed": true,
+      "detail": "lang=True, h1=1, missing_alt=0"
+    },
+    {
+      "check": "case-studies.html:internal_links",
+      "passed": true,
+      "detail": "0 broken links"
+    },
+    {
+      "check": "case-studies.html:seo_meta",
+      "passed": true,
+      "detail": "title=True, desc=True, vp=True, og=True, fav=True"
+    },
+    {
+      "check": "case-studies.html:a11y_basics",
+      "passed": true,
+      "detail": "lang=True, h1=1, missing_alt=0"
+    },
+    {
+      "check": "asset_sizes_under_200kb",
+      "passed": true,
+      "detail": {
+        "favicon.svg": 0.32,
+        "mcp-suite-card.svg": 4.47,
+        "ml-pipeline-card.svg": 3.08,
+        "og-card.svg": 1.4
+      }
+    },
+    {
+      "check": "secret_scan",
+      "passed": true,
+      "detail": "0 secrets detected"
+    }
+  ]
+}

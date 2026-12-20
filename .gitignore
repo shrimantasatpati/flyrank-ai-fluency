@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Local runtime state (agents persist user data locally here)
+agents/data/*.json
+agents/data/*.sqlite
+agents/data/*.db
+!agents/data/.gitkeep
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

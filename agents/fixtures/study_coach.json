@@ -1,0 +1,55 @@
+{
+  "papers": [
+    {
+      "id": "P001",
+      "title": "FlyRank ML Capstone — Refresh / Content Opportunity Scoring",
+      "topic": "search ranking",
+      "key_takeaway": "Ablating 28 static metadata columns down to 16 portable behavioral signals lifted 7-client holdout ROC AUC from 0.519 to 0.711; 60/40 blend hit P@50=0.900 and P@500=0.982 on sealed June 2026 (base 0.685). Observational only, not causal proof.",
+      "source_url": "https://shrimantasatpati.github.io/flyrank-ml-internship/",
+      "tags": ["ml", "evaluation", "leakage"],
+      "added_on": "2026-12-21"
+    },
+    {
+      "id": "P002",
+      "title": "Building Effective Agents (Anthropic Engineering)",
+      "topic": "agentic ai",
+      "key_takeaway": "Start with simple deterministic workflows when steps are known; step up to autonomous agents only when dynamic tool choice and open-ended planning are genuinely needed.",
+      "source_url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "tags": ["agents", "mcp", "architecture"],
+      "added_on": "2026-12-21"
+    }
+  ],
+  "cards": [
+    {
+      "id": "C001",
+      "topic": "evaluation",
+      "question": "Why must Precision@K always be reported alongside the cohort base rate?",
+      "answer": "Without base rate you cannot tell whether P@K reflects real ranking signal or a mostly-positive cohort (e.g., June 2026 base rate was 0.685).",
+      "reps": 1,
+      "interval_days": 1,
+      "ease": 2.5,
+      "due": "2026-12-20"
+    },
+    {
+      "id": "C002",
+      "topic": "mcp",
+      "question": "What are the three core primitives exposed by an MCP server?",
+      "answer": "Tools (executable actions), Resources (read-only context/data), and Prompts (reusable structured prompt templates).",
+      "reps": 0,
+      "interval_days": 0,
+      "ease": 2.5,
+      "due": "2026-12-20"
+    },
+    {
+      "id": "C003",
+      "topic": "ml",
+      "question": "Why was fact_content_query_90d excluded from the FlyRank ML warehouse features?",
+      "answer": "Its window (2026-04-02 to 2026-06-30) overlapped all three outcome months (Apr, May, Jun), creating direct target leakage.",
+      "reps": 0,
+      "interval_days": 0,
+      "ease": 2.5,
+      "due": "2026-12-21"
+    }
+  ],
+  "sessions": []
+}
