@@ -23,4 +23,5 @@
 
 | Device / Browser | Issue Found | Fix Applied | Verified |
 |---|---|---|---|
+| Narrow desktop/tablet pane (~600px) | Right edge of `Contact` link clipped inside sticky header | Tightened nav gaps, added `white-space: nowrap`, and forced full-width wrapped `nav` under `600px` in `docs/index.html` | Pushed to `main` (auto-deploying) |
 | `[YOUR PHONE]` | `[NONE / ISSUE]` | `[FIX]` | `[ ]` |

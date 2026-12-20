@@ -48,7 +48,7 @@
     }
     .skip-link:focus { left: 12px; top: 12px; border-radius: 6px; }
 
-    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 18px; }
 
     header {
       position: sticky; top: 0; z-index: 20;
@@ -58,7 +58,7 @@
     }
     .nav-inner {
       display: flex; align-items: center; justify-content: space-between;
-      gap: 16px; padding: 14px 0; flex-wrap: wrap;
+      gap: 10px 14px; padding: 12px 0; flex-wrap: wrap;
     }
     .brand {
       display: inline-flex; align-items: center; gap: 10px;
@@ -70,9 +70,10 @@
       background: var(--accent); color: var(--bg);
       font-size: 13px; font-weight: 700; letter-spacing: -0.02em;
     }
-    nav { display: flex; gap: 18px; flex-wrap: wrap; }
+    nav { display: flex; gap: 8px 14px; flex-wrap: wrap; }
     nav a {
-      text-decoration: none; color: var(--muted); font-size: 14px; font-weight: 500;
+      text-decoration: none; color: var(--muted); font-size: 13.5px; font-weight: 500;
+      white-space: nowrap;
     }
     nav a:hover, nav a:focus { color: var(--accent); }
 
@@ -207,6 +208,7 @@
       section { padding: 40px 0; }
       .card { padding: 18px; }
       .tool-panel { padding: 18px; }
+      nav { width: 100%; gap: 8px 14px; }
     }
   </style>
 </head>
