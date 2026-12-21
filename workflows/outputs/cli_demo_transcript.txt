@@ -1,0 +1,72 @@
+﻿=== [1/3] Study & Research Coach ===
+{
+  "papers_saved": 2,
+  "flashcards_total": 3,
+  "flashcards_due_today": 3,
+  "review_sessions_logged": 0
+}
+{
+  "grounded": true,
+  "count": 2,
+  "questions": [
+    {
+      "source_id": "C002",
+      "topic": "mcp",
+      "prompt": "What are the three core primitives exposed by an MCP server?",
+      "reference_answer": "Tools (executable actions), Resources (read-only context/data), and Prompts (reusable structured prompt templates)."
+    },
+    {
+      "source_id": "P002",
+      "topic": "agentic ai",
+      "prompt": "From 'Building Effective Agents (Anthropic Engineering)', what is the main takeaway and one limitation to keep in mind?",
+      "reference_answer": "Start with simple deterministic workflows when steps are known; step up to autonomous agents only when dynamic tool choice and open-ended planning are genuinely needed."
+    }
+  ]
+}
+
+=== [2/3] Workflow & Task Triage ===
+# Daily Triage Action Plan
+
+1. **Record 2-minute live agent demo video for FL-07** [HUMAN GATE] (`Just Me`, score `100`, `25m`)
+2. **Audit portfolio HTML links and Open Graph meta tags** (`Automate`, score `92`, `15m`)
+3. **Draft case study trade-offs section with AI review** (`Collaborate`, score `84`, `40m`)
+4. **Format Week 8 retrospective table in README** (`Delegate`, score `74`, `20m`)
+
+=== [3/3] Job & Internship Tracker ===
+Due follow-ups: [
+  {
+    "id": "J001",
+    "company": "Example AI Labs (DEMO)",
+    "role": "Applied AI Engineer",
+    "status": "applied",
+    "updated_on": "2026-12-10",
+    "follow_up_on": "2026-12-17",
+    "notes": "Synthetic demo entry \u2014 replace with real applications locally (agents/data/ is gitignored).",
+    "auto_submit_allowed": false
+  }
+]
+Sample JD audit: {
+  "matched_verified_skills": [
+    "evaluation",
+    "fastapi",
+    "llm",
+    "mcp",
+    "python"
+  ],
+  "unverified_or_gap_terms": [
+    "rust"
+  ],
+  "fit_score_ratio": 0.833,
+  "note": "Directional keyword check only \u2014 never claim unverified gap terms on a CV."
+}
+Draft follow-up (human review required):
+Subject: Following up — Applied AI Engineer application
+
+Hi Example AI Labs (DEMO) team,
+
+I wanted to briefly follow up on my application for the Applied AI Engineer role (currently noted as 'applied'). My recent public work includes a leakage-audited search ranking study on 102,917 sealed holdout pages (https://shrimantasatpati.github.io/flyrank-ml-internship/) and a local-first 3-agent MCP server (https://github.com/shrimantasatpati/flyrank-ai-fluency).
+
+Happy to share any extra details if helpful.
+
+Best,
+Shrimanta Satpati

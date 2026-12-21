@@ -4,6 +4,7 @@
 - **Live Server:** `agents/mcp_server.py` (12 tools, 3 resources, 3 prompts)
 - **CLI Runner:** `agents/cli.py`
 - **Eval Receipt:** `workflows/outputs/eval_report.json` (**`18/18` passed — `100.0%`**)
+- **Live Run Transcripts:** [cli_demo_transcript.txt](../../workflows/outputs/cli_demo_transcript.txt) · [mcp_live_transcript.json](../../workflows/outputs/mcp_live_transcript.json)
 - **Claude Desktop Config Template:** `agents/claude_desktop_config.example.json`
 
 ---

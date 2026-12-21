@@ -21,14 +21,15 @@ What would it take to upgrade my `FL-04` deterministic digest workflow into a fu
 
 ---
 
-## Verified Live MCP Tool-Call Evidence (`tests/test_suite.py`)
+## Verified Live MCP Tool-Call Evidence (`tests/test_suite.py` & `workflows/outputs/mcp_live_transcript.json`)
 
-Automated stdio JSON-RPC 2.0 round-trip executed and passed (`python -m unittest discover -s tests -v`):
+Full verbatim stdio JSON-RPC 2.0 transcript saved in [mcp_live_transcript.json](../../workflows/outputs/mcp_live_transcript.json). Summary of verified calls:
 1. `initialize` → returned server `flyrank-ai-fluency-agents v1.0.0`, capabilities `tools`, `resources`, `prompts`
 2. `tools/list` → `12` tools; `resources/list` → `3` resources; `prompts/list` → `3` prompts
-3. `tools/call` (`triage_classify_task`, `"Send recruiter email"`) → `mode: "Just Me"`, `human_approval_required: true`
-4. `tools/call` (`jobs_audit_jd_fit`, `"Python, MCP, and Kubernetes"`) → matched `python`, `mcp`; flagged `kubernetes` honestly as gap
-5. `resources/read` (`ai-fluency://study/summary`) → returned saved library counts
+3. `tools/call` (`study_build_quiz`, `topic="mcp"`) → grounded 2-question quiz from `C002` + `P002`
+4. `tools/call` (`triage_classify_task`, `"Send recruiter outreach email"`) → `mode: "Just Me"`, `human_approval_required: true`
+5. `tools/call` (`jobs_audit_jd_fit`, `"Python, FastAPI, MCP, LLM evaluation, and Rust"`) → matched verified skills; flagged `rust` honestly as gap
+6. `resources/read` (`ai-fluency://study/summary`) → returned saved library counts (`tests/test_suite.py`)
 
 ## Manual Screenshot Slot (User Action)
 - [ ] Add `agents/claude_desktop_config.example.json` to your Claude Desktop config, run 3 natural-language tasks invoking the MCP tools, and save **screenshots** (`screenshots/fl05_mcp_calls.png`).

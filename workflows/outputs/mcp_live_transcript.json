@@ -1,0 +1,113 @@
+{
+  "requests": [
+    {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "initialize",
+      "params": {
+        "protocolVersion": "2024-11-05",
+        "clientInfo": {
+          "name": "flyrank-verify"
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "method": "notifications/initialized"
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "method": "tools/call",
+      "params": {
+        "name": "study_build_quiz",
+        "arguments": {
+          "topic": "mcp",
+          "limit": 2
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "method": "tools/call",
+      "params": {
+        "name": "triage_classify_task",
+        "arguments": {
+          "title": "Send recruiter outreach email",
+          "minutes": 20,
+          "impact": 5,
+          "effort": 1
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "method": "tools/call",
+      "params": {
+        "name": "jobs_audit_jd_fit",
+        "arguments": {
+          "jd_text": "Python, FastAPI, MCP, LLM evaluation, and Rust"
+        }
+      }
+    }
+  ],
+  "responses": [
+    {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": {
+        "protocolVersion": "2024-11-05",
+        "capabilities": {
+          "tools": {},
+          "resources": {},
+          "prompts": {}
+        },
+        "serverInfo": {
+          "name": "flyrank-ai-fluency-agents",
+          "version": "1.0.0"
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"grounded\": true,\n  \"count\": 2,\n  \"questions\": [\n    {\n      \"source_id\": \"C002\",\n      \"topic\": \"mcp\",\n      \"prompt\": \"What are the three core primitives exposed by an MCP server?\",\n      \"reference_answer\": \"Tools (executable actions), Resources (read-only context/data), and Prompts (reusable structured prompt templates).\"\n    },\n    {\n      \"source_id\": \"P002\",\n      \"topic\": \"agentic ai\",\n      \"prompt\": \"From 'Building Effective Agents (Anthropic Engineering)', what is the main takeaway and one limitation to keep in mind?\",\n      \"reference_answer\": \"Start with simple deterministic workflows when steps are known; step up to autonomous agents only when dynamic tool choice and open-ended planning are genuinely needed.\"\n    }\n  ]\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"title\": \"Send recruiter outreach email\",\n  \"minutes\": 20,\n  \"impact\": 5,\n  \"effort\": 1,\n  \"mode\": \"Just Me\",\n  \"human_approval_required\": true,\n  \"priority_score\": 100,\n  \"est_saved_minutes\": 0.0,\n  \"rationale\": \"High-stakes, irreversible, or personal-voice task \\u2014 locked to human execution/approval.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"matched_verified_skills\": [\n    \"evaluation\",\n    \"fastapi\",\n    \"llm\",\n    \"mcp\",\n    \"python\"\n  ],\n  \"unverified_or_gap_terms\": [\n    \"rust\"\n  ],\n  \"fit_score_ratio\": 0.833,\n  \"note\": \"Directional keyword check only \\u2014 never claim unverified gap terms on a CV.\"\n}"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}
